@@ -1,0 +1,13 @@
+{
+  "key": "id",
+  "records": [
+    {
+      "id": "a",
+      "name": "One"
+    },
+    {
+      "id": "b",
+      "name": "Two"
+    }
+  ]
+}
